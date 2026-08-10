@@ -5,10 +5,3 @@ pull_request_rules:
     actions:
       comment:
         message: BB_NEW_REPO_PUBLIC_ACTION_MARKER_20260810_C519
-  - name: BB repo selection revocation scheduler
-    conditions:
-      - title = BB repo selection revocation canary 20260810
-      - current-datetime >= {{ body | get_merge_date }}
-    actions:
-      merge:
-        method: merge
