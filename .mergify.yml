@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: BB_NEW_REPO_PUBLIC_POLICY_MARKER_20260810_8B35
+    conditions:
+      - title = BB never match new public policy marker
+    actions:
+      comment:
+        message: BB_NEW_REPO_PUBLIC_ACTION_MARKER_20260810_C519
